@@ -23,6 +23,7 @@
 要求提交解题思路文档，不要只提供代码
 
 
+
 HW3 Comments from Yali  
 Total: 42/50
 
@@ -34,3 +35,12 @@ First your data should multiply 1e9 to convert to ppb. (-4p)
 2.1. You don’t print/plot SST monthly climatology.(-1p)
 
 3. line plot is plotting monthly rainfall ranther than anormaly. (-1p)
+
+
+
+HW4 from lijh（29/30）
+
+1.代码逻辑正确，内容完善（10p）
+
+2.你的2.2纬度刻度设置存在错误（-1p）
+
